@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+analytics-env/
+venv/
+.env
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
